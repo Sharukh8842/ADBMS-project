@@ -1,52 +1,214 @@
-# Hotel-Management-System
+# Hotel Ease Reservation & Analytics System
 
-Simple hotel booking website with content management system. Users can book rooms for specific dates. Admin can create, update, and delete room details. Admin can manage everything in the app.
+A complete Hotel Management System developed using **PHP** and **MongoDB**. The system allows customers to book rooms online and enables hotel staff to manage reservations, rooms, staff members, payments, and analytics through an administrative dashboard.
 
-## Video
-<!--<a href="https://www.youtube.com/watch?v=rKwBxxVXWkM">click here..</a>-->
-https://github.com/tushar-2223/Hotel-Management-System/assets/87109400/08742fd7-5e7b-4459-90ef-c4e6b3e0cabd
+---
 
-## Tech Stack 
+## Project Overview
 
-```sh
-HTML
-CSS
-JAVASCRIPT
-PHP
-BOOTSTRAP 
+Hotel Ease is a responsive web application designed to automate hotel operations including reservation management, guest billing, room inventory control, and staff management.
+
+The project was migrated from a traditional SQL database to **MongoDB**, providing a flexible and scalable NoSQL solution.
+
+### Technology Stack
+
+**Frontend**
+
+* HTML5
+* CSS3
+* JavaScript
+* Bootstrap 5
+* SweetAlert
+* Chart.js
+* Morris.js
+
+**Backend**
+
+* PHP 8.2+
+* Composer
+* MongoDB PHP Library
+
+**Database**
+
+* MongoDB (HotelEaseDB)
+
+---
+
+## Features
+
+### Customer Features
+
+* User Registration
+* User Login
+* Online Room Booking
+* Room Availability Viewing
+* Reservation Requests
+
+### Admin Features
+
+* Staff Login
+* Dashboard Analytics
+* Booking Management
+* Room Inventory Management
+* Staff Management
+* Payment Tracking
+* Invoice Generation
+* Excel Data Export
+
+---
+
+## Database Collections
+
+### signup
+
+Stores customer accounts.
+
+### emp_login
+
+Stores administrator login credentials.
+
+### room
+
+Stores hotel room information and pricing.
+
+### staff
+
+Stores employee details and roles.
+
+### roombook
+
+Stores customer booking records.
+
+### payment
+
+Stores billing and invoice information.
+
+---
+
+## Project Structure
+
+```text
+Hotel-Ease/
+│
+├── admin/
+│   ├── admin.php
+│   ├── dashboard.php
+│   ├── roombook.php
+│   ├── payment.php
+│   ├── room.php
+│   ├── staff.php
+│   └── ...
+│
+├── config.php
+├── index.php
+├── home.php
+├── logout.php
+├── migrate.php
+│
+├── composer.json
+├── composer.lock
+└── README.md
 ```
 
-## Requirements Windows:
+---
 
-```sh
-1 Download & Install: XAMPP in C:\xampp (default)
-2 Clone this repository in C:\xampp\htdocs
-3 Run XAMPP and start "Apache" and "MySQL"
-4 Open the link "localhost/phpmyadmin/"
-5 Click on new at sidebar and create a database name "bluebirdhotel"
-After clicking database click import and select the file "bluebirdhotel.sql"
-Open the link "http://localhost/Hotel-Management-System/"
-Now register and login
+## Functional Requirements
+
+* User Authentication
+* Room Booking System
+* Vacancy Tracking
+* Reservation Management
+* Dynamic Billing
+* Invoice Generation
+* Dashboard Analytics
+* Room & Staff Management
+* Excel Report Export
+
+---
+
+## Non-Functional Requirements
+
+* Secure Session Management
+* Data Integrity
+* Fast Query Execution
+* MongoDB Aggregation Support
+* Scalability
+* High Availability
+* Responsive User Interface
+* Local Deployment Support
+
+---
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/yourusername/Hotel-Ease-Reservation-System.git
 ```
 
-## Requirements Linux[Rocky Linux 9]:
+### Install Dependencies
 
-```sh
-1 Install dnf package manager
-2 Clone this repository in your home directory
-3 Enable execute permissions on setup.sh `chmod 755 setup.sh`
-4 Login as root or use `sudo su - root`
-5 Run setup.sh `./setup.sh`
-Open the link "http://localhost/Hotel-Management-System/"
-Now register and login
+```bash
+composer install
 ```
 
+### Start MongoDB
 
-### login page
+Ensure MongoDB is running locally:
 
-```sh
-== Staff Login ==
-
-Email : Admin@gmail.com
-Password : 1234
+```bash
+mongod
 ```
+
+### Configure Database
+
+Update MongoDB connection settings inside:
+
+```php
+config.php
+```
+
+### Run Application
+
+Place the project inside:
+
+```text
+xampp/htdocs/
+```
+
+Then open:
+
+```text
+http://localhost/Hotel-Ease
+```
+
+---
+
+## Dashboard Analytics
+
+The system uses MongoDB Aggregation Pipelines to generate:
+
+* Room Occupancy Statistics
+* Revenue Reports
+* Booking Trends
+* Room Type Distribution
+
+---
+
+## Future Improvements
+
+* Online Payment Gateway Integration
+* MongoDB Atlas Deployment
+* Email Notifications
+* Mobile Application
+* AI-Based Room Recommendations
+* Advanced Analytics Dashboard
+
+---
+
+## Developed For
+
+Advanced Database Systems (NoSQL) Project
+
+Institute of Space Technology (IST)
